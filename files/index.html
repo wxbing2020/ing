@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文件 · ing</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+  <span class="logo">ing · 圈X重写</span>
+  <nav>
+    <a href="/">首页</a>
+    <a href="/rewrite/">重写</a>
+    <a href="/rules/">分流</a>
+    <a class="on" href="/files/">文件</a>
+    <a href="/docs/">资料</a>
+  </nav>
+</header>
+
+<h1 class="page">文件</h1>
+<p class="lead">没有扩展名的杂项文件与资源，按需下载。直链格式：<code>https://wxb.wwxx.uk/文件名</code>。</p>
+
+<ul class="list">
+  <li><code>Sub-Store</code><span class="tag">订阅管理</span><span style="color:var(--mut);font-size:13px">Sub-Store 相关脚本/配置</span><span class="act"><a href="/Sub-Store">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/Sub-Store">复制直链</a></span></li>
+  <li><code>TestFlight</code><span class="tag">TestFlight</span><span style="color:var(--mut);font-size:13px">TestFlight 相关文件</span><span class="act"><a href="/TestFlight">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/TestFlight">复制直链</a></span></li>
+  <li><code>JDqiandao</code><span class="tag">京东签到</span><span style="color:var(--mut);font-size:13px">京东签到脚本</span><span class="act"><a href="/JDqiandao">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/JDqiandao">复制直链</a></span></li>
+  <li><code>shandianxiazai</code><span class="tag">闪电下载</span><span style="color:var(--mut);font-size:13px">闪电下载相关脚本</span><span class="act"><a href="/shandianxiazai">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/shandianxiazai">复制直链</a></span></li>
+  <li><code>aiqiyi</code><span class="tag">爱奇艺</span><span style="color:var(--mut);font-size:13px">对应 App 的脚本/配置</span><span class="act"><a href="/aiqiyi">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/aiqiyi">复制直链</a></span></li>
+  <li><code>aliyun</code><span class="tag">阿里云</span><span style="color:var(--mut);font-size:13px">对应服务的脚本/配置</span><span class="act"><a href="/aliyun">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/aliyun">复制直链</a></span></li>
+  <li><code>caiyun</code><span class="tag">彩云</span><span style="color:var(--mut);font-size:13px">对应 App 的脚本/配置</span><span class="act"><a href="/caiyun">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/caiyun">复制直链</a></span></li>
+  <li><code>xunlei</code><span class="tag">迅雷</span><span style="color:var(--mut);font-size:13px">对应 App 的脚本/配置</span><span class="act"><a href="/xunlei">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/xunlei">复制直链</a></span></li>
+  <li><code>Dcuments</code><span class="tag">文档</span><span style="color:var(--mut);font-size:13px">杂项文档/资料文件</span><span class="act"><a href="/Dcuments">下载</a> · <a href="#" data-copy="https://wxb.wwxx.uk/Dcuments">复制直链</a></span></li>
+</ul>
+
+<p class="lead" style="margin-top:22px">这些文件多为脚本或配置，具体内容与用法请打开文件查看，或到 <a href="https://github.com/wxbing2020/ing/tree/QX">GitHub 仓库</a> 对照提交记录。</p>
+
+<footer class="site">
+  <div><a href="https://github.com/wxbing2020/ing/tree/QX">查看仓库源文件</a> · <a href="/docs/">使用说明与免责声明</a></div>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(e){
+    e.preventDefault();
+    navigator.clipboard.writeText(b.dataset.copy).then(function(){
+      var t=b.textContent; b.textContent='已复制'; setTimeout(function(){b.textContent=t},1200);
+    });
+  });
+});
+</script>
+</body>
+</html>
