@@ -1,0 +1,41 @@
+:root{
+  color-scheme: light dark;
+  --bg:#f6f7f9; --card:#ffffff; --fg:#1f2328; --mut:#6b7280;
+  --line:#e6e8eb; --brand:#2563eb; --brand-soft:#eff4ff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1117; --card:#161b22; --fg:#e6edf3; --mut:#8b949e;
+         --line:#30363d; --brand:#58a6ff; --brand-soft:#132039; }
+}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+     background:var(--bg);color:var(--fg)}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:28px 18px 60px}
+header.site{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+header.site .logo{font-weight:800;font-size:19px;letter-spacing:.3px}
+header.site nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+header.site nav a{padding:6px 12px;border-radius:999px;color:var(--mut);font-size:14px;border:1px solid transparent}
+header.site nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+header.site nav a.on{background:var(--brand-soft);color:var(--brand);border-color:var(--line)}
+h1.page{font-size:26px;margin:0 0 6px}
+p.lead{color:var(--mut);margin:0 0 26px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
+.card:hover{border-color:var(--brand);text-decoration:none}
+.card h3{margin:0 0 6px;font-size:16px;color:var(--fg)}
+.card p{margin:0;color:var(--mut);font-size:13.5px;line-height:1.6}
+.card .ico{font-size:20px;display:block;margin-bottom:8px}
+ul.list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+           display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+ul.list code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--fg)}
+ul.list .tag{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+ul.list .act{margin-left:auto;font-size:13px}
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid #d93025;border-radius:12px;
+      padding:16px 18px;font-size:14px;line-height:1.8}
+.note p{margin:0 0 10px}
+.note p:last-child{margin:0}
+footer.site{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+kbd{font-family:inherit;background:var(--brand-soft);color:var(--brand);border-radius:5px;padding:1px 6px;font-size:13px}
