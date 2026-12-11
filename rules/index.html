@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分流 · ing</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+  <span class="logo">ing · 圈X重写</span>
+  <nav>
+    <a href="/">首页</a>
+    <a href="/rewrite/">重写</a>
+    <a class="on" href="/rules/">分流</a>
+    <a href="/files/">文件</a>
+    <a href="/docs/">资料</a>
+  </nav>
+</header>
+
+<h1 class="page">分流</h1>
+<p class="lead">分流规则与策略列表（.list）。直链格式：<code>https://wxb.wwxx.uk/fenliu.list</code>。</p>
+
+<ul class="list">
+  <li><code>ChinaMax.list</code><span class="tag">国内直连</span><span style="color:var(--mut);font-size:13px">最大化的中国大陆域名列表，适合 DIRECT</span><span class="act"><a href="/ChinaMax.list">查看</a> · <a href="#" data-copy="https://wxb.wwxx.uk/ChinaMax.list">复制直链</a></span></li>
+  <li><code>HBO.list</code><span class="tag">HBO</span><span style="color:var(--mut);font-size:13px">HBO 相关域名走代理</span><span class="act"><a href="/HBO.list">查看</a> · <a href="#" data-copy="https://wxb.wwxx.uk/HBO.list">复制直链</a></span></li>
+  <li><code>NetEaseMusic.list</code><span class="tag">网易云</span><span style="color:var(--mut);font-size:13px">网易云音乐域名/解锁相关</span><span class="act"><a href="/NetEaseMusic.list">查看</a> · <a href="#" data-copy="https://wxb.wwxx.uk/NetEaseMusic.list">复制直链</a></span></li>
+  <li><code>fenliu.list</code><span class="tag">自定义分流</span><span style="color:var(--mut);font-size:13px">自用分流规则集</span><span class="act"><a href="/fenliu.list">查看</a> · <a href="#" data-copy="https://wxb.wwxx.uk/fenliu.list">复制直链</a></span></li>
+  <li><code>fenliuxiuzheng.list</code><span class="tag">分流修正</span><span style="color:var(--mut);font-size:13px">对上述分流规则的补充与修正</span><span class="act"><a href="/fenliuxiuzheng.list">查看</a> · <a href="#" data-copy="https://wxb.wwxx.uk/fenliuxiuzheng.list">复制直链</a></span></li>
+</ul>
+
+<p class="lead" style="margin-top:22px">在 Quantumult X 里使用：<kbd>设置</kbd> → <kbd>分流</kbd> → <kbd>引用</kbd>，粘贴直链并选择策略（如 <code>direct</code> / <code>proxy</code>）。</p>
+
+<footer class="site">
+  <div><a href="https://github.com/wxbing2020/ing/tree/QX">查看仓库源文件</a> · <a href="/docs/">使用说明与免责声明</a></div>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(e){
+    e.preventDefault();
+    navigator.clipboard.writeText(b.dataset.copy).then(function(){
+      var t=b.textContent; b.textContent='已复制'; setTimeout(function(){b.textContent=t},1200);
+    });
+  });
+});
+</script>
+</body>
+</html>
