@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>重写 · ing</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site">
+  <span class="logo">ing · 圈X重写</span>
+  <nav>
+    <a href="/">首页</a>
+    <a class="on" href="/rewrite/">重写</a>
+    <a href="/rules/">分流</a>
+    <a href="/files/">文件</a>
+    <a href="/docs/">资料</a>
+  </nav>
+</header>
+
+<h1 class="page">重写</h1>
+<p class="lead">Quantumult X 的 rewrite 脚本与配置。直链格式：<code>https://wxb.wwxx.uk/文件名</code>。</p>
+
+<ul class="list">
+  <li><code>JS.conf</code><span class="tag">重写配置</span><span style="color:var(--mut);font-size:13px">重写脚本的引用清单，批量启用所需 JS</span><span class="act"><a href="/JS.conf">直接打开</a> · <a href="#" data-copy="https://wxb.wwxx.uk/JS.conf">复制直链</a></span></li>
+  <li><code>MeiTuXiuXiu.js</code><span class="tag">美图秀秀</span><span style="color:var(--mut);font-size:13px">解除部分功能限制的重写脚本</span><span class="act"><a href="/MeiTuXiuXiu.js">直接打开</a> · <a href="#" data-copy="https://wxb.wwxx.uk/MeiTuXiuXiu.js">复制直链</a></span></li>
+  <li><code>chongxie.txt</code><span class="tag">重写条目</span><span style="color:var(--mut);font-size:13px">常用重写规则集合（文字版）</span><span class="act"><a href="/chongxie.txt">直接打开</a> · <a href="#" data-copy="https://wxb.wwxx.uk/chongxie.txt">复制直链</a></span></li>
+  <li><code>lanren.conf</code><span class="tag">懒人配置</span><span style="color:var(--mut);font-size:13px">懒人版重写配置，直接引用即用</span><span class="act"><a href="/lanren.conf">直接打开</a> · <a href="#" data-copy="https://wxb.wwxx.uk/lanren.conf">复制直链</a></span></li>
+</ul>
+
+<p class="lead" style="margin-top:22px">在 Quantumult X 里使用：<kbd>设置</kbd> → <kbd>重写</kbd> → <kbd>引用</kbd>，粘贴对应直链即可（.conf 用「引用」，单条 JS 用「脚本」）。</p>
+
+<footer class="site">
+  <div><a href="https://github.com/wxbing2020/ing/tree/QX">查看仓库源文件</a> · <a href="/docs/">使用说明与免责声明</a></div>
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(e){
+    e.preventDefault();
+    navigator.clipboard.writeText(b.dataset.copy).then(function(){
+      var t=b.textContent; b.textContent='已复制'; setTimeout(function(){b.textContent=t},1200);
+    });
+  });
+});
+</script>
+</body>
+</html>
