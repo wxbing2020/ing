@@ -1,0 +1,21 @@
+# Old root paths -> organized folders (2026-12-18)
+/JS.conf /rewrite/JS.conf 301
+/MeiTuXiuXiu.js /rewrite/MeiTuXiuXiu.js 301
+/chongxie.txt /rewrite/chongxie.txt 301
+/lanren.conf /rewrite/lanren.conf 301
+/Dcuments /rewrite/Dcuments 301
+/Sub-Store /files/Sub-Store 301
+/TestFlight /files/TestFlight 301
+/JDqiandao /files/JDqiandao 301
+/shandianxiazai /files/shandianxiazai 301
+/aiqiyi /files/aiqiyi 301
+/aliyun /files/aliyun 301
+/caiyun /files/caiyun 301
+/xunlei /files/xunlei 301
+/ChinaMax.list /rules/ChinaMax.list 301
+/HBO.list /rules/HBO.list 301
+/NetEaseMusic.list /rules/NetEaseMusic.list 301
+/fenliu.list /rules/fenliu.list 301
+/fenliuxiuzheng.list /rules/fenliuxiuzheng.list 301
+/OpenAI /rules/OpenAI 301
+/Loopback /rules/Loopback 301
