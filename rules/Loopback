@@ -1,0 +1,45 @@
+mode: rule
+ipv6: false
+proxies:
+  - name: Diretto
+    type: direct
+proxy-groups:
+  - name: Uscita
+    type: select
+    proxies:
+      - Diretto
+rules:
+  - MATCH,DIRECT
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: redir-host
+  fake-ip-range: 10.7.1.1/16
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+    - 9.9.9.9
+    - tls://1.1.1.1
+    - tls://8.8.8.8
+tun:
+  enable: true
+  stack: gvisor
+  mtu: 1280
+  auto-route: true
+  dns-hijack:
+    - any:53
+  loopback-address:
+    - 10.7.0.1
+  route-address:
+    - 10.7.0.0/16
+    - 172.19.0.0/16
+    - fdfe:dcbe:9876::/126
+  route-exclude-address:
+    - 0.0.0.0/0
+  inet4-route-address:
+    - 10.7.0.0/16
+    - 172.19.0.0/16
+  inet6-route-address:
+    - fdfe:dcbe:9876::/126
+  inet4-route-exclude-address:
+    - 0.0.0.0/0
