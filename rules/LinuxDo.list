@@ -1,0 +1,7 @@
+# NAME: LinuxDo
+# LINUX DO 直连：主站/App 接口/登录授权、帖子图片与表情、备用域名
+# 在 Quantumult X 分流引用里添加直链并选择 direct 策略即可
+
+host-suffix, linux.do, direct
+host-suffix, ldstatic.com, direct
+host-suffix, linuxdo.org, direct
