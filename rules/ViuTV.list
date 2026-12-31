@@ -1,0 +1,9 @@
+host-suffix, cognito-identity.us-east-1.amazonaws.com, ViuTV
+host-suffix, d1k2us671qcoau.cloudfront.net, ViuTV
+host-suffix, d2anahhhmp1ffz.cloudfront.net, ViuTV
+host-suffix, dfp6rglgjqszk.cloudfront.net, ViuTV
+host-suffix, mobileanalytics.us-east-1.amazonaws.com, ViuTV
+host-suffix, viu.com, ViuTV
+host-suffix, viu.now.com, ViuTV
+host-suffix, viu.tv, ViuTV
+user-agent, Viu*, ViuTV

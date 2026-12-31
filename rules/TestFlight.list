@@ -1,0 +1,3 @@
+host, beta.apple.com, TestFlight
+host, testflight.apple.com, TestFlight
+host-keyword, testflight, TestFlight

@@ -1,0 +1,13 @@
+host, ai.google.dev, Gemini
+host, alkalimakersuite-pa.clients6.google.com, Gemini
+host, makersuite.google.com, Gemini
+host-suffix, bard.google.com, Gemini
+host-suffix, deepmind.com, Gemini
+host-suffix, deepmind.google, Gemini
+host-suffix, gemini.google.com, Gemini
+host-suffix, generativeai.google, Gemini
+host-suffix, proactivebackend-pa.googleapis.com, Gemini
+host-suffix, apis.google.com, Gemini
+host-keyword, colab, Gemini
+host-keyword, developerprofiles, Gemini
+host-keyword, generativelanguage, Gemini
