@@ -1,0 +1,14 @@
+#!name=LinuxDo
+#!desc=LINUX DO 直连：主站/App 接口/登录授权、帖子图片与表情、备用域名（手机可视化版，TV 请继续用原 LinuxDo.list）
+#!author=wxb
+#!version=1.0
+#!updated=2027-01-01
+#!homepage=https://wxb.wwxx.uk/rules/LinuxDo.list
+#!arg select route = direct | proxy
+#!arg title route = LINUX DO 策略
+#!arg labels route = 直接连接 | 走代理
+#!arg info route = 默认直连；改走代理时三条规则一起切换。仅手机开启资源解析器时可用，TV 解析器关闭请勿引用本文件。
+
+host-suffix, linux.do, {{{route}}}
+host-suffix, ldstatic.com, {{{route}}}
+host-suffix, linuxdo.org, {{{route}}}
